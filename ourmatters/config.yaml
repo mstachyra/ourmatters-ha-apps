@@ -1,0 +1,34 @@
+name: OurMatters
+# Musi być równa wersji obrazu; Docker Image CI sprawdza to przy tagu v*.
+version: "0.7.0"
+slug: ourmatters
+description: Wspólne listy zakupów i zadań dla domowników
+url: https://github.com/mstachyra/ourmatters-ha-apps
+image: ghcr.io/mstachyra/ourmatters-homeassistant
+arch:
+  - amd64
+  - aarch64
+ports:
+  8128/tcp: 8128
+ports_description:
+  8128/tcp: Aplikacja web, API i MCP
+webui: http://[HOST]:[PORT:8128]/auth/start
+watchdog: http://[HOST]:[PORT:8128]/api/health
+# Zatrzymanie na czas kopii: plik bazy SQLite skopiowany w trakcie zapisu mógłby być niespójny.
+backup: cold
+map:
+  # Tylko do odczytu; stąd wczytuje się ourmatters-export.zip.
+  - type: app_config
+options:
+  public_url: http://homeassistant.local:8128
+  open_registration: false
+  trusted_proxies: []
+  admin_emails: []
+schema:
+  public_url: url
+  homeassistant_url: url?
+  open_registration: bool
+  trusted_proxies:
+    - str
+  admin_emails:
+    - email

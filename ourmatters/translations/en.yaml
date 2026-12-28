@@ -1,0 +1,21 @@
+configuration:
+  public_url:
+    name: OurMatters address
+    description: >-
+      The address you open the app at, without a path. Signing in works only there.
+      Changing it signs out every device.
+  homeassistant_url:
+    name: Home Assistant address
+    description: Needed only if you don't use My Home Assistant, e.g. http://homeassistant.local:8123.
+  open_registration:
+    name: Registration without an invitation
+    description: The first account can always be created. After that, an invitation link is needed unless this is on.
+  trusted_proxies:
+    name: Trusted proxies
+    description: >-
+      Addresses or networks of a proxy or tunnel in front of OurMatters, e.g. 172.30.33.0/24 for other Home Assistant apps.
+  admin_emails:
+    name: Administrators
+    description: E-mails of existing accounts that review feedback and bug reports.
+network:
+  8128/tcp: Web app, API and MCP

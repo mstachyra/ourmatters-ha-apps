@@ -1,0 +1,22 @@
+configuration:
+  public_url:
+    name: Adres OurMatters
+    description: >-
+      Adres, pod którym otwierasz aplikację, bez ścieżki. Logowanie działa tylko pod nim.
+      Zmiana wylogowuje wszystkie urządzenia.
+  homeassistant_url:
+    name: Adres Home Assistant
+    description: >-
+      Potrzebny tylko wtedy, gdy nie używasz My Home Assistant, np. http://homeassistant.local:8123.
+  open_registration:
+    name: Rejestracja bez zaproszenia
+    description: Pierwsze konto zakładasz zawsze. Potem bez tej opcji potrzebny jest link z zaproszeniem.
+  trusted_proxies:
+    name: Zaufane proxy
+    description: >-
+      Adresy lub sieci proxy albo tunelu przed OurMatters, np. 172.30.33.0/24 dla innych aplikacji Home Assistant.
+  admin_emails:
+    name: Prowadzący
+    description: E-maile istniejących kont, które przeglądają opinie i zgłoszenia błędów.
+network:
+  8128/tcp: Aplikacja web, API i MCP
