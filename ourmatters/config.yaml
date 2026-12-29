@@ -1,6 +1,6 @@
 name: OurMatters
 # Musi być równa wersji obrazu; Docker Image CI sprawdza to przy tagu v*.
-version: "0.7.0"
+version: "0.7.1"
 slug: ourmatters
 description: Wspólne listy zakupów i zadań dla domowników
 url: https://github.com/mstachyra/ourmatters-ha-apps
